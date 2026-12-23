@@ -1,0 +1,5 @@
+patches/*.patch -text
+pilot/*.cjs text eol=lf
+pilot/*.py text eol=lf
+pilot/*.ps1 text eol=crlf
+README.md text eol=lf
